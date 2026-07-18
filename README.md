@@ -144,7 +144,7 @@ imputation method.
 ## Repository Contents
 
 LightTwin/
-├── LightTwin_Notebook.ipynb
-├── lighttwin_results.zip
-├── colab_run_link.txt
-└── README.md
+. LightTwin_Notebook.ipynb
+. lighttwin_results.zip
+. colab_run_link.txt
+. README.md
